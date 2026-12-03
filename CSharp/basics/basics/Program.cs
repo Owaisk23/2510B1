@@ -210,15 +210,15 @@ Console.WriteLine("Hello, 2510B1!");
 
 //Do- While
 
-int j = 10;
-do
-{
-    Console.WriteLine("J");
-    j++;
-} while (j < 23);
+//int j = 10;
+//do
+//{
+//    Console.WriteLine("J");
+//    j++;
+//} while (j < 23);
 
 
-//int num;
+//int num; //22
 
 //char ans;
 
@@ -244,19 +244,20 @@ do
 // ARRAY FIXED SIZED
 
 //int[] temperatures = new int[5];
-////                          length
+//////                          length
 
 //temperatures[0] = 43;
 //temperatures[1] = 40;
 //temperatures[2] = 13;
 //temperatures[3] = 23;
 //temperatures[4] = 33;
-////temperatures[5] = 60;
+////temperatures[5] = 33;
+//////temperatures[5] = 60;
 
 
-//Console.WriteLine(temperatures[4]);
+//Console.WriteLine(temperatures[5]);
 
-//int[] itemPrice = { 440, 60, 120, 770, 1200, 800 };
+//int[] itemPrice = { 440, 60, 120, 770, 1200, 800, 1400 };
 
 //foreach (var item in itemPrice)
 //{
@@ -266,16 +267,17 @@ do
 
 //string[] countries = { "Pak", "Ind", "Afg", "Iran", "Iraq", "China", "Pak", "America" };
 
-//Array.Sort(countries);
-//Array.Reverse(countries);
+////Array.Sort(countries);
+////Array.Reverse(countries);
 
 
 
-//foreach (var country in countries){ 
+//foreach (var country in countries)
+//{
 //    Console.WriteLine(country);
 //}
 
-//Console.WriteLine(Array.IndexOf(countries, "China"));
+////Console.WriteLine(Array.IndexOf(countries, "China"));
 //Console.WriteLine(Array.LastIndexOf(countries, "Pak"));
 
 
@@ -284,22 +286,19 @@ do
 //int[,] multiArr =
 //{
 //    {23, 55},
-//   //00   01
 //    {27, 25},
-//  //10   11
 //    {25, 35},
-// //  20   21
 //    {24, 45},
 //    {21, 65},
 //    {20, 75},
 //};
 
-//Console.WriteLine(multiArr[1, 1]);
+//Console.WriteLine(multiArr[3, 0]);
 
 
 //for(int i = 0; i < multiArr.GetLength(0); i++)
 //{
-//    for(int j = 0; j < multiArr.GetLength(1); j++)
+//    for (int j = 0; j < multiArr.GetLength(1); j++)
 //    {
 //        Console.WriteLine(multiArr[i, j]);
 //    }
@@ -307,7 +306,7 @@ do
 
 //C# unintialized variables bool = true, int = 0, str = null default values
 
-//Math.Power 
+//Math.Power
 
 //Console.WriteLine(Math.Pow(3,3));
 
@@ -324,12 +323,12 @@ do
 //    new string[2] {"Dart", "Flutter"}
 //};
 
-//Console.WriteLine(skillSet[3][1]);
+//Console.WriteLine(skillSet[0][3]);
 
 
 //for(int i = 0; i < skillSet.Length; i++)
 //{
-//    for(int j = 0; j < skillSet[i].Length; j++)
+//    for (int j = 0; j < skillSet[i].Length; j++)
 //    {
 //        Console.WriteLine(skillSet[i][j]);
 //    }
@@ -343,13 +342,94 @@ do
 //    }
 //}
 
+//FUNCTIONS IN C#
+
+// return type function() {body}
+//NO RETURN NO PARAMETER
+
+//void Greet()
+//{
+//    Console.WriteLine("Good Morning from KHI!");
+//}
+
+////CALLING
+//Greet();
+
+////NO RETURN WITH PARAMETER
+
+//void Greet(string name)
+//{
+//    Console.WriteLine($"Hi, {name}, Good Morning from KHI!");
+//}
+
+////CALLING
+//Greet("Imran");
+//Greet("Faraz");
+//Greet("Haris");
+//Greet("Usama");
+
+//RETURN WITH NO PARAMETER
+//string Greet()
+//{
+//    return "Good Morning from KHI!";
+//}
+
+//CALLING
+//Console.WriteLine(Greet());
+
+//int add()
+//{
+//    return 23 + 23;
+//}
+
+//Console.WriteLine(add());
+
+////RETURN WITH PARAMETER
+string EmpDetails(string name, byte age)
+{
+    return ($"Employee Name: {name}, Employee Age: {age}");
+}
+
+////CALLING
+Console.WriteLine(EmpDetails("Hassan", 22));
+
+//DATA STRUCTURES
+
+//COLLECTIONS 
+//GENERIC COLLECTIONS
+//LIST, STACK, QUEUE, DICTIONARY
+//LIST: Add
+
+List<string> SuperCars = new List<string>();
+SuperCars.Add("Supra"); //0
+SuperCars.Add("BMW"); //1
+SuperCars.Add("GTR");
+SuperCars.Add("Mark X");
 
 
+List<string> Cars = new List<string>();
+Cars.Add("Accord CL7"); //0
+Cars.Add("Civic"); //1
+Cars.Add("Yaris");
+Cars.Add("City");
+Cars.Add("Mercedes");
+Cars.Add("Audi");
+Cars.Add("Boss");
+
+Console.WriteLine(Cars[2]);
+Console.WriteLine(Cars.Count);
+Console.WriteLine(Cars.Contains("Audi"));
+//Console.WriteLine(Cars.Remove("Boss"));
+//Cars.RemoveAt(2);
+Cars.Insert(5, "Cultus");
+
+Cars.AddRange(SuperCars);
+Cars.RemoveRange(1, 3);
+
+foreach (string Car in Cars)
+{
+    Console.WriteLine(Car);
+}
 
 
-
-
-
-
-
-
+//NON GENERIC COLLECTIONS
