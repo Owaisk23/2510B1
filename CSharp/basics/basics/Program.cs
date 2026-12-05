@@ -384,14 +384,14 @@ Console.WriteLine("Hello, 2510B1!");
 
 //Console.WriteLine(add());
 
-////RETURN WITH PARAMETER
-string EmpDetails(string name, byte age)
-{
-    return ($"Employee Name: {name}, Employee Age: {age}");
-}
+//////RETURN WITH PARAMETER
+//string EmpDetails(string name, byte age)
+//{
+//    return ($"Employee Name: {name}, Employee Age: {age}");
+//}
 
-////CALLING
-Console.WriteLine(EmpDetails("Hassan", 22));
+//////CALLING
+//Console.WriteLine(EmpDetails("Hassan", 22));
 
 //DATA STRUCTURES
 
@@ -400,36 +400,104 @@ Console.WriteLine(EmpDetails("Hassan", 22));
 //LIST, STACK, QUEUE, DICTIONARY
 //LIST: Add
 
-List<string> SuperCars = new List<string>();
-SuperCars.Add("Supra"); //0
-SuperCars.Add("BMW"); //1
-SuperCars.Add("GTR");
-SuperCars.Add("Mark X");
+//List<string> SuperCars = new List<string>();
+//SuperCars.Add("Supra"); //0
+//SuperCars.Add("BMW"); //1
+//SuperCars.Add("GTR");
+//SuperCars.Add("Mark X");
 
 
-List<string> Cars = new List<string>();
-Cars.Add("Accord CL7"); //0
-Cars.Add("Civic"); //1
-Cars.Add("Yaris");
-Cars.Add("City");
-Cars.Add("Mercedes");
-Cars.Add("Audi");
-Cars.Add("Boss");
+//List<string> Cars = new List<string>();
+//Cars.Add("Accord CL7"); //0
+//Cars.Add("Civic"); //1
+//Cars.Add("Yaris");
+//Cars.Add("City");
+//Cars.Add("Mercedes");
+//Cars.Add("Audi");
+//Cars.Add("Boss");
 
-Console.WriteLine(Cars[2]);
-Console.WriteLine(Cars.Count);
-Console.WriteLine(Cars.Contains("Audi"));
-//Console.WriteLine(Cars.Remove("Boss"));
-//Cars.RemoveAt(2);
-Cars.Insert(5, "Cultus");
+//Console.WriteLine(Cars[2]);
+//Console.WriteLine(Cars.Count);
+//Console.WriteLine(Cars.Contains("Audi"));
+////Console.WriteLine(Cars.Remove("Boss"));
+////Cars.RemoveAt(2);
+//Cars.Insert(5, "Cultus");
 
-Cars.AddRange(SuperCars);
-Cars.RemoveRange(1, 3);
+//Cars.AddRange(SuperCars);
+//Cars.RemoveRange(1, 3);
 
-foreach (string Car in Cars)
+//foreach (string Car in Cars)
+//{
+//    Console.WriteLine(Car);
+//}
+
+// STACK: LIFO (Last In First Out)
+//e.g: piles of plate
+//Methods: Insert: Push, Delete: Pop
+//Stack<string> cities = new Stack<string>();
+////INSERTION
+//cities.Push("Khi");
+//cities.Push("Isb");
+//cities.Push("Lhr");
+//cities.Push("Hyd");
+//cities.Push("Mul");
+
+////DELETE
+//cities.Pop(); //mul
+//cities.Pop(); //Hyd
+
+
+//foreach (var city in cities)
+//{
+//    Console.WriteLine(city);
+//}
+//QUEUE: FIFO (First In First Out)
+//e.g: Passport office line
+//methods: Insert: Enqueue, Delete:     Dequeue
+//Queue<string> stdNames = new Queue<string>();
+////INSERTION
+//stdNames.Enqueue("Khi");
+//stdNames.Enqueue("Isb");
+//stdNames.Enqueue("Lhr");
+//stdNames.Enqueue("Hyd");
+//stdNames.Enqueue("Mul");
+
+////DELETE
+//stdNames.Dequeue(); //Khi
+//stdNames.Dequeue(); //Isb
+
+
+//foreach (var std in stdNames)
+//{
+//    Console.WriteLine(std);
+//}
+
+
+//DICTIONARY(Key: Val)
+
+Dictionary<string, string> empDetails = new Dictionary<string, string>();
+empDetails.Add("empName", "Owais");
+empDetails.Add("empDesig", "Software Developer");
+empDetails.Add("empAddress", "North Nazimabad");
+empDetails.Add("empImg", "owais.jpg");
+empDetails.Add("empEmail", "owais@gmail.com");
+empDetails.Add("empPass", "Karachi786@");
+
+Console.WriteLine(empDetails["empImg"]);
+foreach(var item in empDetails)
 {
-    Console.WriteLine(Car);
+    string[] test = (item.ToString().Split(','));
+    //string key = test[0]; //[
+    //string value = test[1]; //]
+
+    string key = test[0].Trim('[');
+    string value = test[1].Trim(']');
+
+    Console.WriteLine(key);
+    Console.WriteLine(value);
+    Console.WriteLine(item);
 }
+
 
 
 //NON GENERIC COLLECTIONS
