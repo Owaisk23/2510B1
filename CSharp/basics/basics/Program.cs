@@ -1,4 +1,6 @@
 ﻿
+using System.Collections;
+
 Console.WriteLine("Hello, 2510B1!");
 
 //DATATYPES
@@ -475,29 +477,85 @@ Console.WriteLine("Hello, 2510B1!");
 
 //DICTIONARY(Key: Val)
 
-Dictionary<string, string> empDetails = new Dictionary<string, string>();
-empDetails.Add("empName", "Owais");
-empDetails.Add("empDesig", "Software Developer");
-empDetails.Add("empAddress", "North Nazimabad");
-empDetails.Add("empImg", "owais.jpg");
-empDetails.Add("empEmail", "owais@gmail.com");
-empDetails.Add("empPass", "Karachi786@");
+//Dictionary<string, string> empDetails = new Dictionary<string, string>();
+//empDetails.Add("empName", "Owais");
+//empDetails.Add("empDesig", "Software Developer");
+//empDetails.Add("empAddress", "North Nazimabad");
+//empDetails.Add("empImg", "owais.jpg");
+//empDetails.Add("empEmail", "owais@gmail.com");
+//empDetails.Add("empPass", "Karachi786@");
 
-Console.WriteLine(empDetails["empImg"]);
-foreach(var item in empDetails)
+//Console.WriteLine(empDetails["empImg"]);
+//foreach(var item in empDetails)
+//{
+//    string[] test = (item.ToString().Split(','));
+//    //string key = test[0]; //[
+//    //string value = test[1]; //]
+
+//    string key = test[0].Trim('[');
+//    string value = test[1].Trim(']');
+
+//    Console.WriteLine(key);
+//    Console.WriteLine(value);
+//    Console.WriteLine(item);
+//}
+
+//foreach(var item in empDetails)
+//{
+//    Console.WriteLine(item.Key + ": " + item.Value);
+//}
+
+//NON GENERIC COLLECTIONS(NO FIXED DATATYPE)
+//HASHTABLES
+Hashtable students = new Hashtable();
+students.Add("stdName", "Rayyan");
+students.Add("stdMarks", 90);
+students.Add("stdExamStatus", "Pass");
+students.Add("stdImg", "rayyan.png");
+students.Add("stdValid", true);
+
+
+Console.WriteLine(students["stdName"]);
+Console.WriteLine(students.Contains("stdMarks"));
+Console.WriteLine(students.ContainsValue(90));
+
+foreach(DictionaryEntry student in students)
 {
-    string[] test = (item.ToString().Split(','));
-    //string key = test[0]; //[
-    //string value = test[1]; //]
+    Console.WriteLine(student.Key + ": " + student.Value);
+}
 
-    string key = test[0].Trim('[');
-    string value = test[1].Trim(']');
+Console.WriteLine(students.GetHashCode());
 
-    Console.WriteLine(key);
-    Console.WriteLine(value);
-    Console.WriteLine(item);
+//ARRAY LIST
+
+ArrayList Cars = new ArrayList();
+Cars.Add("Accord");
+Cars.Add("Honda");
+Cars.Add("CL7");
+Cars.Add("Silver");
+Cars.Add("2000cc");
+Cars.Add(true);
+
+
+Console.WriteLine(Cars.Count);
+
+foreach(var Car in Cars)
+{
+    Console.WriteLine(Car);
 }
 
 
 
-//NON GENERIC COLLECTIONS
+
+
+
+
+
+
+
+
+
+
+
+
+
