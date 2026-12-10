@@ -1,5 +1,6 @@
 ﻿
 using System.Collections;
+using System.ComponentModel.Design;
 
 Console.WriteLine("Hello, 2510B1!");
 
@@ -507,42 +508,141 @@ Console.WriteLine("Hello, 2510B1!");
 
 //NON GENERIC COLLECTIONS(NO FIXED DATATYPE)
 //HASHTABLES
-Hashtable students = new Hashtable();
-students.Add("stdName", "Rayyan");
-students.Add("stdMarks", 90);
-students.Add("stdExamStatus", "Pass");
-students.Add("stdImg", "rayyan.png");
-students.Add("stdValid", true);
+//Hashtable students = new Hashtable();
+//students.Add("stdName", "Rayyan");
+//students.Add("stdMarks", 90);
+//students.Add("stdExamStatus", "Pass");
+//students.Add("stdImg", "rayyan.png");
+//students.Add("stdValid", true);
 
 
-Console.WriteLine(students["stdName"]);
-Console.WriteLine(students.Contains("stdMarks"));
-Console.WriteLine(students.ContainsValue(90));
+//Console.WriteLine(students["stdName"]);
+//Console.WriteLine(students.Contains("stdMarks"));
+//Console.WriteLine(students.ContainsValue(90));
 
-foreach(DictionaryEntry student in students)
+//foreach(DictionaryEntry student in students)
+//{
+//    Console.WriteLine(student.Key + ": " + student.Value);
+//}
+
+//Console.WriteLine(students.GetHashCode());
+
+////ARRAY LIST
+
+//ArrayList Cars = new ArrayList();
+//Cars.Add("Accord");
+//Cars.Add("Honda");
+//Cars.Add("CL7");
+//Cars.Add("Silver");
+//Cars.Add("2000cc");
+//Cars.Add(true);
+
+
+//Console.WriteLine(Cars.Count);
+
+//foreach(var Car in Cars)
+//{
+//    Console.WriteLine(Car);
+//}
+
+//STRING METHODS
+
+//string test = """{ "name": "Owais"}""";
+//Console.WriteLine(test);
+
+//string test = "We are learning \"C#\"";
+//Console.WriteLine(test);
+//Console.WriteLine(test.Replace("learning", "Mastering"));
+
+//CODING BEST EXAMPLES
+
+//Indentation (Readable by using spaces and new lines)
+//Comments
+//Meaningful Identifiers(Var Names) Employee -> Emp || X -> a, b, c
+//Errors (Exceptional Handling)
+//Less repeatition
+
+//OOP(Object Oriented Programming)
+//It is an approach to write code cleaner and better
+//readable
+//reuseable
+//optimize
+//proper structure of code is maintained
+
+//INHERITANCE
+//1. Single Level Inheritance e.g Vehicle -> Car
+//2. Multi Level Inheritance e.g Vehicle -> Car -> ECar
+//3. Heirarichial Inheritance e.g Vehicle -> Car, e.g Vehicle -> Bike
+//4. Multiple Inheritance
+//5. Hybrid Inheritance e.g Vehicle -> Car, Vehicle -> Car -> ECar, Car -> ECar
+
+
+
+//Object
+
+
+
+
+
+//Class
+
+public class Aeroplane
 {
-    Console.WriteLine(student.Key + ": " + student.Value);
+    //Properties
+    public string? Airline;
+    public string? Name;
+    public int Seats;
+    public int Crew;
+    public string? Power;
+
+    //Constructors
+    public Aeroplane()
+    {
+        this.Airline = "Not Specified";
+        this.Name = "unknown";
+        this.Seats = 0;
+        this.Crew = 0;
+        this.Power = null;
+    }
+
+    public Aeroplane(string Name)
+    {
+        this.Airline = "Not Specified";
+        this.Name = Name;
+        this.Seats = 0;
+        this.Crew = 0;
+        this.Power = null;
+    }
+
+    //Methods
+
+    public void takeOff()
+    {
+        Console.WriteLine($"{this.Name} is taking off. Best Wishes...!");
+    }
+    public void land()
+    {
+        Console.WriteLine($"{this.Name} is landing on 4th runway...!");
+    }
 }
 
-Console.WriteLine(students.GetHashCode());
-
-//ARRAY LIST
-
-ArrayList Cars = new ArrayList();
-Cars.Add("Accord");
-Cars.Add("Honda");
-Cars.Add("CL7");
-Cars.Add("Silver");
-Cars.Add("2000cc");
-Cars.Add(true);
 
 
-Console.WriteLine(Cars.Count);
 
-foreach(var Car in Cars)
-{
-    Console.WriteLine(Car);
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
