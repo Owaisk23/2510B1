@@ -580,51 +580,125 @@ Console.WriteLine("Hello, 2510B1!");
 
 //Object
 
+// ClassName    ObjName  = new Constructor
+//Aeroplane  Boeing707 = new Aeroplane(); //default contructor
+//Console.WriteLine(Boeing707.Airline);
+//Console.WriteLine(Boeing707.Name);
+//Console.WriteLine(Boeing707.Seats);
+//Console.WriteLine(Boeing707.Crew);
+//Console.WriteLine(Boeing707.Power);
+
+//Boeing707.Name = "Boeing707";
+//Console.WriteLine(Boeing707.Name);
+
+//Boeing707.takeOff();
+
+//// ClassName    ObjName  = new Constructor
+//Aeroplane f16 = new Aeroplane("PAF"); //default contructor\
+//f16.takeOff();
+//Console.WriteLine(f16.Airline);
+//Console.WriteLine(f16.Name);
+
+//Aeroplane f17 = new Aeroplane("PAF", "F-17 Thunder", 2, 2, "8500hp"); //default contructor\
+//f17.takeOff();
+//f17.land();
+////Class
+
+//public class Aeroplane
+//{
+//    //Properties
+//    public string? Airline;
+//    public string? Name;
+//    public int Seats;
+//    public int Crew;
+//    public string? Power;
+
+//    //Default Constructors
+//    public Aeroplane()
+//    {
+//        this.Airline = "Not Specified";
+//        this.Name = "unknown";
+//        this.Seats = 0;
+//        this.Crew = 0;
+//        this.Power = null;
+//    }
+
+//    public Aeroplane(string Name)
+//    {
+//        this.Airline = "Not Specified";
+//        this.Name = Name;
+//        this.Seats = 0;
+//        this.Crew = 0;
+//        this.Power = null;
+//    }
+
+//    //Parameterized Constructor
+//    public Aeroplane(string Aline, string name, int seat, int crew, string pow)
+//    {
+//        this.Airline = Aline;
+//        this.Name = name;
+//        this.Seats = seat;
+//        this.Crew = crew;
+//        this.Power = pow;
+//    }
+
+//    //Methods
+
+//    public void takeOff()
+//    {
+//        Console.WriteLine($"{this.Name} is taking off. Best Wishes...!");
+//    }
+//    public void land()
+//    {
+//        Console.WriteLine($"{this.Name} is landing on 4th runway...!");
+//    }
+//}
+
+// Polymorphism
+// Method Overloading
+// Method Overriding
+// 3. Abstraction
+//4. Encapsulation
 
 
 
 
-//Class
+// Parent Class | Base Class | Super Class
 
-public class Aeroplane
+public class Vehicle
 {
-    //Properties
-    public string? Airline;
-    public string? Name;
-    public int Seats;
-    public int Crew;
-    public string? Power;
+    public string regNo;
+    public string color;
 
-    //Constructors
-    public Aeroplane()
+    public Vehicle(string regNo, string color)
     {
-        this.Airline = "Not Specified";
-        this.Name = "unknown";
-        this.Seats = 0;
-        this.Crew = 0;
-        this.Power = null;
+        this.regNo = regNo;
+        this.color = color;
     }
 
-    public Aeroplane(string Name)
+    public void Run()
     {
-        this.Airline = "Not Specified";
-        this.Name = Name;
-        this.Seats = 0;
-        this.Crew = 0;
-        this.Power = null;
-    }
-
-    //Methods
-
-    public void takeOff()
-    {
-        Console.WriteLine($"{this.Name} is taking off. Best Wishes...!");
-    }
-    public void land()
-    {
-        Console.WriteLine($"{this.Name} is landing on 4th runway...!");
+        Console.WriteLine($"{this.regNo} vehicle started running");
     }
 }
+
+//Child Class | Derived Class | Sub Class
+
+public class Car : Vehicle
+{
+    public string brand;
+    public string model;
+    public int price;
+
+    public Car(string regno, string color, string brand, string model, int price) : base(regno, color)
+    {
+        this.brand = brand;
+        this.model = model;
+        this.price = price;
+    }
+}
+
+
 
 
 
