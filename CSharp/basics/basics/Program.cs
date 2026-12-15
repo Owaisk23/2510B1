@@ -660,41 +660,97 @@ Console.WriteLine("Hello, 2510B1!");
 // 3. Abstraction
 //4. Encapsulation
 
+////Object
+
+//Vehicle abc = new Vehicle("ASQ-820", "Silver");
+//abc.Run();
+
+//Car mercedez = new Car("TZ-8905", "Black", "Mercedez", "Benz C-Class", 34000000);
+//mercedez.Run();
+//mercedez.Run(450);
 
 
+//// Parent Class | Base Class | Super Class
 
-// Parent Class | Base Class | Super Class
+//public class Vehicle
+//{
+//    //Properties
+//    public string regNo;
+//    public string color;
 
-public class Vehicle
+//    //constructor
+//    public Vehicle(string regNo, string color)
+//    {
+//        this.regNo = regNo;
+//        this.color = color;
+//    }
+
+//    //method
+//    public void Run()
+//    {
+//        Console.WriteLine($"{this.regNo} vehicle started running");
+//    }
+//}
+
+////Child Class | Derived Class | Sub Class
+
+//public class Car : Vehicle
+//{
+//    //properties
+//    public string brand;
+//    public string model;
+//    public int price;
+
+//    //constructor
+//    public Car(string regno, string color, string brand, string model, int price) : base(regno, color)
+//    {
+//        this.brand = brand;
+//        this.model = model;
+//        this.price = price;
+//    }
+
+//    //method overriding 
+//    public void Run()
+//    {
+//        Console.WriteLine($"{this.brand} {this.model} car started running");
+//    }
+
+//    //method overloading
+//    public void Run(int speed)
+//    {
+//        Console.WriteLine($"{this.brand} {this.model} {this.regNo} started running " +
+//            $"at the {speed} MPH");
+//    }
+//}
+
+
+//Interfaces,{Static, Abstract}
+
+interface FrontEndDevelopment
 {
-    public string regNo;
-    public string color;
-
-    public Vehicle(string regNo, string color)
-    {
-        this.regNo = regNo;
-        this.color = color;
-    }
-
-    public void Run()
-    {
-        Console.WriteLine($"{this.regNo} vehicle started running");
-    }
+    public void SimpleDesign();
+    public void ConplexDesign(string name);
 }
 
-//Child Class | Derived Class | Sub Class
-
-public class Car : Vehicle
+interface BackendEndDevelopment
 {
-    public string brand;
-    public string model;
-    public int price;
+    public void SimpleCrud();
+    public void ConplexAPI();
+    public void Authentication();
+}
 
-    public Car(string regno, string color, string brand, string model, int price) : base(regno, color)
+public class FrontEndDeveloper : FrontEndDevelopment
+{
+    //method implementation
+
+    public void SimpleDesign()
     {
-        this.brand = brand;
-        this.model = model;
-        this.price = price;
+        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
+    }
+
+    public void ConplexDesign(string name)
+    {
+        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
     }
 }
 
