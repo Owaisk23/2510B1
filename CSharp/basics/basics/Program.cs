@@ -723,19 +723,28 @@ Console.WriteLine("Hello, 2510B1!");
 //    }
 //}
 
+//Interface Calling Object
+FrontEndDeveloper tayyab = new FrontEndDeveloper();
+tayyab.ComplexDesign("Tayyab");
+tayyab.SimpleDesign();
+
+FullStackDeveloper Zaryab = new FullStackDeveloper();
+Zaryab.SimpleDesign();
+Zaryab.ComplexAPI();
+
 
 //Interfaces,{Static, Abstract}
 
 interface FrontEndDevelopment
 {
     public void SimpleDesign();
-    public void ConplexDesign(string name);
+    public void ComplexDesign(string name);
 }
 
 interface BackendEndDevelopment
 {
     public void SimpleCrud();
-    public void ConplexAPI();
+    public void ComplexAPI();
     public void Authentication();
 }
 
@@ -748,11 +757,49 @@ public class FrontEndDeveloper : FrontEndDevelopment
         Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
     }
 
-    public void ConplexDesign(string name)
+    public void ComplexDesign(string name)
     {
         Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
     }
 }
+
+//Multiple Inheritance
+
+public class FullStackDeveloper: FrontEndDevelopment, BackendEndDevelopment
+{
+    public void SimpleDesign()
+    {
+        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
+    }
+
+    public void ComplexDesign(string name)
+    {
+        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
+    }
+
+    public void SimpleCrud()
+    {
+        Console.WriteLine("WE will provide you simple crud operations");
+    }
+    public void ComplexAPI()
+    {
+        Console.WriteLine("WE will provide you complex API");
+    }
+    public void Authentication()
+    {
+        Console.WriteLine("WE will provide you simple authenication");
+    }
+
+}
+
+
+
+
+
+
+
+
+
 
 
 
