@@ -723,86 +723,178 @@ Console.WriteLine("Hello, 2510B1!");
 //    }
 //}
 
-//Interface Calling Object
-FrontEndDeveloper tayyab = new FrontEndDeveloper();
-tayyab.ComplexDesign("Tayyab");
-tayyab.SimpleDesign();
+////Interface Calling Object
+//FrontEndDeveloper tayyab = new FrontEndDeveloper();
+//tayyab.ComplexDesign("Tayyab");
+//tayyab.SimpleDesign();
 
-FullStackDeveloper Zaryab = new FullStackDeveloper();
-Zaryab.SimpleDesign();
-Zaryab.ComplexAPI();
+//FullStackDeveloper Zaryab = new FullStackDeveloper();
+//Zaryab.SimpleDesign();
+//Zaryab.ComplexAPI();
 
 
-//Interfaces,{Static, Abstract}
+////Interfaces,{Static, Abstract}
 
-interface FrontEndDevelopment
+//interface FrontEndDevelopment
+//{
+//    public void SimpleDesign();
+//    public void ComplexDesign(string name);
+//}
+
+//interface BackendEndDevelopment
+//{
+//    public void SimpleCrud();
+//    public void ComplexAPI();
+//    public void Authentication();
+//}
+
+//public class FrontEndDeveloper : FrontEndDevelopment
+//{
+//    //method implementation
+
+//    public void SimpleDesign()
+//    {
+//        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
+//    }
+
+//    public void ComplexDesign(string name)
+//    {
+//        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
+//    }
+//}
+
+////Multiple Inheritance
+
+//public class FullStackDeveloper: FrontEndDevelopment, BackendEndDevelopment
+//{
+//    public void SimpleDesign()
+//    {
+//        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
+//    }
+
+//    public void ComplexDesign(string name)
+//    {
+//        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
+//    }
+
+//    public void SimpleCrud()
+//    {
+//        Console.WriteLine("WE will provide you simple crud operations");
+//    }
+//    public void ComplexAPI()
+//    {
+//        Console.WriteLine("WE will provide you complex API");
+//    }
+//    public void Authentication()
+//    {
+//        Console.WriteLine("WE will provide you simple authenication");
+//    }
+
+//}
+
+
+//ACCESS Modifiers
+
+//1.PUBLIC (anyone can access from any where in the program.)
+//2.PRIVATE (Only owner class can access)
+//3.PROTECTED (Only owner class and child class can access it)
+
+//DELEGATES
+//Normal delegates
+
+//MyMaths.MyMathsDelegate Eval = new MyMaths.MyMathsDelegate(MyMaths.Add);
+//Eval(55, 23);
+
+
+////MultiCast Delegates
+//MyMaths.MyMathsDelegate MultiEval;
+
+//MultiEval = MyMaths.Mult;
+//MultiEval(5, 9);
+
+//MultiEval = MyMaths.Div;
+//MultiEval(15, 5);
+
+
+//MultiEval = MyMaths.Sub;
+//MultiEval(25, 9);
+
+
+//public class MyMaths
+//{
+//    public delegate void MyMathsDelegate(double num1, double num2);
+
+//    public static void Add(double a, double b) 
+//    { 
+//        Console.WriteLine(a + b);
+//    }
+//    public static void Sub(double a, double b) 
+//    { 
+//        Console.WriteLine(a - b);
+//    }public static void Mult(double a, double b) 
+//    { 
+//        Console.WriteLine(a * b);
+//    }public static void Div(double a, double b) 
+//    {
+//        if(b != 0)
+//        {
+//            Console.WriteLine(a / b);
+//        }
+//        else
+//        {
+//            Console.WriteLine("Can't divide by zero");
+//        }
+//    }
+//}
+
+//Shopping.GetItem buy;
+//buy = Shopping.GetEatables;
+//buy("Jam", 550, "Black cuurent jam with great delight");
+
+
+
+//public class Shopping
+//{
+//    public delegate void GetItem(string name, int price, string description);
+
+//    public static void GetEatables(string name, int price, string desc)
+//    {
+//        Console.WriteLine("You have bought eatable {0} at Rs. {1}.  {2}.", name, price, desc);
+//    }
+
+//    public static void GetGadgets(string name, int price, string desc)
+//    {
+//        Console.WriteLine("You have bought gadgets {0} at Rs. {1}.  {2}.", name, price, desc);
+//    }
+//}
+
+//Getter & Setter
+
+Animal cat = new Animal();
+cat.Name = "TOM";
+cat.Age = 7;
+Console.WriteLine(cat.Name);
+Console.WriteLine(cat.Age);
+
+public class Animal
 {
-    public void SimpleDesign();
-    public void ComplexDesign(string name);
-}
+    public string? Name { get; set; } //auto complete properties
+    private int age;
 
-interface BackendEndDevelopment
-{
-    public void SimpleCrud();
-    public void ComplexAPI();
-    public void Authentication();
-}
-
-public class FrontEndDeveloper : FrontEndDevelopment
-{
-    //method implementation
-
-    public void SimpleDesign()
+    public int Age
     {
-        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
-    }
+        get { return age; }
 
-    public void ComplexDesign(string name)
-    {
-        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
+        set
+        {
+            if (value < 10)
+            {
+                age = value;
+            }
+            else { }
+        }
     }
 }
-
-//Multiple Inheritance
-
-public class FullStackDeveloper: FrontEndDevelopment, BackendEndDevelopment
-{
-    public void SimpleDesign()
-    {
-        Console.WriteLine("WE will provide you simple and responsive design using HTML, CSS and JS");
-    }
-
-    public void ComplexDesign(string name)
-    {
-        Console.WriteLine($"Hi this is {name}, We will provide you animated and complex design using HTML, CSS, JS, React And NextJS");
-    }
-
-    public void SimpleCrud()
-    {
-        Console.WriteLine("WE will provide you simple crud operations");
-    }
-    public void ComplexAPI()
-    {
-        Console.WriteLine("WE will provide you complex API");
-    }
-    public void Authentication()
-    {
-        Console.WriteLine("WE will provide you simple authenication");
-    }
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
