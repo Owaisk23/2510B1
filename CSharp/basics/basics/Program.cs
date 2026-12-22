@@ -1,6 +1,7 @@
 ﻿
 using System.Collections;
 using System.ComponentModel.Design;
+using System.Net.Http.Headers;
 
 Console.WriteLine("Hello, 2510B1!");
 
@@ -868,38 +869,103 @@ Console.WriteLine("Hello, 2510B1!");
 //    }
 //}
 
-//Getter & Setter
+////Getter & Setter
 
-Animal cat = new Animal();
-cat.Name = "TOM";
-cat.Age = 7;
-Console.WriteLine(cat.Name);
-Console.WriteLine(cat.Age);
+//Animal cat = new Animal();
+//cat.Name = "TOM";
+//cat.Age = 17;
+//Console.WriteLine(cat.Name);
+//Console.WriteLine(cat.Age);
 
-public class Animal
+//public class Animal
+//{
+//    public string? Name { get; set; } //auto complete properties
+//    private int age;
+
+//    public int Age
+//    {
+//        get { return age; }
+
+//        set
+//        {
+//            if (value < 10)
+//            {
+//                age = value;
+//            }
+//            else { }
+//        }
+//    }
+//}
+
+
+////Records VS Class
+
+//User Zaryab = new User();
+//Zaryab.id = 1;
+//Zaryab.name = "Zaryab Shah";
+
+//User Hassan = new User();
+//Hassan.id = 1;
+//Hassan.name = "Zaryab Shah";
+
+////Console.WriteLine(Zaryab);
+//Console.WriteLine(Zaryab == Hassan);
+
+
+//User1 Sharjeel = new User1();
+//Sharjeel.id = 1;
+//Sharjeel.name = "Sharjeel Ali";
+
+//User1 Mohsin = new User1();
+//Mohsin.id = 1;
+//Mohsin.name = "Sharjeel Ali";
+
+////Console.WriteLine(Sharjeel);
+//Console.WriteLine(Sharjeel == Mohsin);
+
+//public class User
+//{
+//    public int id { get; set; }
+//    public string? name { get; set; }
+//}
+
+//public record User1
+//{
+//    public int id { get; set; }
+//    public string? name { get; set; }
+//}
+
+
+//Events
+myCar AccordCL7 = new myCar();
+AccordCL7.speedUp += new myCar.speedCar(myCar.carMoved);
+AccordCL7.drive();
+
+public class myCar
 {
-    public string? Name { get; set; } //auto complete properties
-    private int age;
+    public delegate void speedCar();
+    public event speedCar speedUp;
 
-    public int Age
+    public int speed = 0;
+
+    public void drive()
     {
-        get { return age; }
-
-        set
+        for (int i = 1; i < 100; i++)
         {
-            if (value < 10)
+            if(i > 50)
             {
-                age = value;
+                speedUp();
             }
-            else { }
+            Console.WriteLine($"The car is moving at {i} mph");
+            System.Threading.Thread.Sleep(300);
         }
     }
+
+    public static void carMoved()
+    {
+        Console.WriteLine("The speed limit has exceeded");
+    }
 }
-
-
-
-
-
 
 
 
