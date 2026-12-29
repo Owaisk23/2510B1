@@ -13,18 +13,47 @@ namespace Firstproject.Controllers
             _logger = logger;
         }
 
+        [HttpGet]
         public IActionResult Index()
         {
+            //ViewBag.Name = "Owais Ahmed Khan";
+            //ViewBag.Designation = "Software Developer";
             return View();
-        } 
-        
+        }
+
+        [HttpPost]
+        public IActionResult Index(string email, string pwd)
+        {
+            if(email == "admin@gmail.com" && pwd == "aptech")
+            {
+                TempData["email"] = "Hello" + email;
+                TempData.Keep();
+
+                return RedirectToAction("Privacy");
+            }
+
+
+            return View();
+        }
+
         public IActionResult About()
         {
+            ViewData["Company"] = "Devtrio Ltd.";
+            ViewData["Address"] = "Karachi, Pakistan";
+            TempData.Keep();
+            return View();
+        }
+
+        public IActionResult Contact()
+        {
+            TempData["Mail"] = "devtrio@gmail.com";
+            TempData.Keep();
             return View();
         }
 
         public IActionResult Privacy()
         {
+            TempData.Keep();
             return View();
         }
 
