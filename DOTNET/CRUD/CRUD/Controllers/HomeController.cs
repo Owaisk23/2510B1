@@ -18,6 +18,21 @@ namespace CRUD.Controllers
             return View(db.Airbuds.ToList());
         }
 
+        [HttpGet]
+        public IActionResult AddProduct()
+        {
+            return View();
+        }
+
+
+        [HttpPost]
+        public IActionResult AddProduct(Airbud airbud)
+        {
+            db.Airbuds.Add(airbud);
+            db.SaveChanges();
+            return RedirectToAction("Index");
+        }
+
         public IActionResult Privacy()
         {
             return View();

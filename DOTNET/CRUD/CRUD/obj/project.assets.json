@@ -7585,11 +7585,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "Z:\\Desktop\\2510B1\\CRUD\\CRUD\\CRUD.csproj",
+      "projectUniqueName": "Z:\\Desktop\\2510B1\\DOTNET\\CRUD\\CRUD\\CRUD.csproj",
       "projectName": "CRUD",
-      "projectPath": "Z:\\Desktop\\2510B1\\CRUD\\CRUD\\CRUD.csproj",
+      "projectPath": "Z:\\Desktop\\2510B1\\DOTNET\\CRUD\\CRUD\\CRUD.csproj",
       "packagesPath": "C:\\Users\\owaisahmed\\.nuget\\packages\\",
-      "outputPath": "Z:\\Desktop\\2510B1\\CRUD\\CRUD\\obj\\",
+      "outputPath": "Z:\\Desktop\\2510B1\\DOTNET\\CRUD\\CRUD\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
