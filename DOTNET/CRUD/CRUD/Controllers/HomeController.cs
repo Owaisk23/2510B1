@@ -33,6 +33,48 @@ namespace CRUD.Controllers
             return RedirectToAction("Index");
         }
 
+        [HttpGet]
+        public IActionResult EditProduct(int id)
+        {
+            var product = db.Airbuds.FirstOrDefault(x => x.Id == id);
+            //var product = db.Airbuds.Find(id);
+            return View(product);
+        }
+
+
+        [HttpPost]
+        public IActionResult EditProduct(Airbud airbud)
+        {
+            db.Airbuds.Update(airbud);
+            db.SaveChanges();
+            return RedirectToAction("Index");
+        }
+        
+        [HttpGet]
+        public IActionResult DeleteProduct(int id)
+        {
+            var product = db.Airbuds.FirstOrDefault(x => x.Id == id);
+            //var product = db.Airbuds.Find(id);
+            return View(product);
+        }
+
+
+        [HttpPost]
+        public IActionResult DeleteProduct(Airbud airbud)
+        {
+            db.Airbuds.Remove(airbud);
+            db.SaveChanges();
+            return RedirectToAction("Index");
+        }
+
+
+        public IActionResult Details(int id)
+        {
+            var product = db.Airbuds.FirstOrDefault(x => x.Id == id);
+            //var product = db.Airbuds.Find(id);
+            return View(product);
+        }
+
         public IActionResult Privacy()
         {
             return View();
